@@ -1,0 +1,7 @@
+build/
+target/
+data/
+.gradle/
+*.md
+.git/
+.gitignore
